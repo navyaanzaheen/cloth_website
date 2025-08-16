@@ -1,0 +1,365 @@
+/* Heading */
+.royalty-heading {
+  font-size: calc(100vmin * (66 / 100) * (14 / 100));
+  font-weight: 700;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  font: 500 24px/1.35 "Helvetica Neue", Quicksand, Montserrat;
+  color: #282828;
+}
+
+/* Sign-up button */
+a.sign-up {
+  display: inline-flex;
+  white-space: nowrap;
+  font-size: 26px; /* or any readable size */
+  font-weight: 700;
+  border-radius: 15px;
+  color: #fff;
+  background-color: #282828;
+  border: 1px solid #282828;
+  padding:25px;
+  text-transform: uppercase;
+  transition: 0.5s ease;
+  width: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Generic container */
+.r-row {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Section heading */
+.rs-row.header {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Flex row layout for "How It Works" block */
+.rs-row.flex {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Each column block */
+.rs-column {
+  max-width: 300px;
+  text-align: center;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+/* Step number styling (01, 02, 03) */
+.ideas-theme.head {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* Description below each image */
+.rss-row {
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 8px;
+  color: #444;
+}
+
+.rss-row .general-theme,
+.rss-row .ideas-theme {
+  font-size: inherit;
+}
+
+/* Promo headline */
+.promo-1 {
+  white-space: nowrap;
+  display: inline-block; /* or inline-flex if you use flex features */
+  font-size: 28px;        /* adjust as needed */
+  text-transform: uppercase;
+  padding: 10px;
+}
+
+/* Text + Image block styling */
+.ideas-theme {
+  color: #8dc540;
+  font-size: 26px;
+}
+
+/* Promo amount styling */
+.promo-amount {
+  white-space: nowrap;
+  display: inline-block;
+  font-weight: bold;
+  font-size: 59px; /* or adjust based on design */
+  color: lightgreen;  /* Optional: Highlighted red or brand color */
+  margin-left: 5px;
+}
+
+.upper-case {
+  text-transform: uppercase;
+}
+
+/* Shared flex utility */
+.flex {
+  display:flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin: 10px;
+  align-items: center;
+}
+
+span.general-theme {
+  color: #282828;
+  font-size: 26px;
+}
+
+/* NEW: Combined section styling for image + text upward horizontal */
+.how-it-works-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 30px 0;
+}
+
+.how-it-works-text {
+  max-width: 450px;
+  text-align: left;
+  margin: auto;
+}
+
+.how-it-works-text h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.how-it-works-text p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .how-it-works-wrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .how-it-works-text {
+    text-align: center;
+  }
+}
+
+
+/* Container: main row holding the big image and the right content */
+.r-row.flex {
+  display: flex;
+  flex-wrap: nowrap;          /* prevent wrapping */
+  align-items: center;        /* vertical alignment center */
+  justify-content: center;    /* center horizontally */
+  gap: 40px;                  /* space between columns */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left big image column */
+.r-column:first-child {
+  flex: 0 0 auto;             /* fixed size based on image */
+  max-width: 250px;           /* or adjust as needed */
+}
+
+/* Right content column (heading + 3 images) */
+.r-column:last-child {
+  flex: 1 1 600px;            /* flexible width */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Heading inside right column */
+.rs-row.header {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* Container for the three smaller images */
+.rs-row.flex {
+  display: flex;
+  justify-content: flex-start;
+  gap: 25px;
+}
+
+/* Each smaller image + description column */
+.rs-column {
+  flex: 1 1 150px;
+  max-width: 150px;
+  text-align: center;
+}
+
+/* Small description text under images */
+.promo-2.small-text {
+  font-size: 14px;
+  margin-top: 8px;
+  color: #444;
+}
+
+/* Make sure images don’t get too big */
+.rs-mark-1,
+.rs-mark-2,
+.rs-mark-3 {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Responsive fallback */
+@media (max-width: 768px) {
+  .r-row.flex {
+    flex-wrap: wrap;
+  }
+  .r-column:first-child,
+  .r-column:last-child {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+  .rs-row.flex {
+    justify-content: center;
+  }
+}
+
+
+/* Center everything */
+.r-row.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+  margin: 50px auto;
+  max-width: 1300px;
+  flex-wrap: wrap;
+}
+
+/* Left image column */
+.r-column:first-child {
+  flex: 0 0 auto;
+}
+
+/* Right content column */
+.r-column:last-child {
+  flex: 1 1 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header text */
+.rs-row.header {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Three images row */
+.rs-row.flex {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Each image + text */
+.rs-column {
+  text-align: center;
+  max-width: 180px;
+}
+
+/* Increase image sizes */
+.rs-mark-1,
+.rs-mark-2,
+.rs-mark-3 {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* Big left image */
+.r-mark-2 {
+  width: 250px;
+  height: auto;
+}
+
+/* Description under images */
+.promo-2.small-text {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #444;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+  .r-row.flex {
+    flex-direction: column;
+  }
+
+  .rs-row.flex {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .r-mark-2 {
+    width: 200px;
+  }
+
+  
+  
+
+  .rs-row.header {
+    font-size: 24px;
+  }
+}
+
+
+.r-row.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem; /* optional spacing */
+  flex-wrap: wrap; /* allows responsiveness on small screens */
+}
+
+.r-column.text-content {
+  flex: 1;
+  text-align: left;
+}
+
+.r-column.image-content {
+  flex: 1;
+  text-align: right;
+}
+
+.r-mark-1 {
+  max-width: 100%;
+  height: auto;
+}

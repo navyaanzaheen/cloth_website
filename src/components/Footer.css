@@ -1,0 +1,25 @@
+#emailInput{
+    background: white;
+    border:1px solid black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    box-shadow: none;
+    height: 45px;
+    padding-left: 15px;
+}
+
+#whatsappInput{
+    background: white;
+    border: 1px solid black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    box-shadow: none;
+    height: 45px;
+    padding-left: 15px;
+}
+
+
+a{
+    font-size: medium;
+    color: #565454;
+}

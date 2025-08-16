@@ -1,0 +1,70 @@
+img{
+    border-radius: 15px 0px;
+    margin-left: 15px;
+}
+
+.categories-container {
+  /* Desktop: flex row with gap */
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  flex-wrap: nowrap; /* No wrap */
+  overflow-x: visible;
+}
+
+.categories-container figure {
+  flex: 0 0 auto; /* Do not shrink */
+  text-align: center;
+  margin: 0;
+}
+
+.categories-container img {
+  width: 120px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.categories-container img:hover {
+  transform: scale(1.05);
+}
+
+.categories-container figcaption {
+  margin-top: 0.5rem;
+  font-weight: 300;
+  color: #222;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+/* MOBILE VIEW: max-width 767px */
+@media (max-width: 767px) {
+  .categories-container {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    gap: 0.5rem;
+    padding-left: 1rem;
+  }
+  
+  /* Hide scrollbar (optional) */
+  .categories-container::-webkit-scrollbar {
+    display: none;
+  }
+  .categories-container {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  /* Stack horizontally with no wrap and enable scroll */
+  .categories-container {
+    flex-wrap: nowrap;
+  }
+
+  .categories-container figure {
+    min-width: 120px;
+    margin-right: 1rem;
+  }
+}

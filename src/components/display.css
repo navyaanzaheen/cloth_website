@@ -1,0 +1,70 @@
+/* Container wrapper */
+.grid-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 20px;
+}
+
+/* Flex row for buttons and label */
+.switch-product-view {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+
+.spv-label {
+  margin-top: -60px;
+  margin-right: 10px;
+}
+
+/* Base button styles */
+.four-product-view,
+.three-product-view,
+.two-product-view {
+  width: 28px;
+  height: 28px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: none;
+  margin-left: 10px;
+  cursor: pointer;
+  margin-top: -60px;
+  position: relative;
+  background-color: transparent;
+}
+
+/* Original icons */
+.four-product-view {
+  background-image: url('../assets/Filter/four-products-icon.svg');
+}
+
+.three-product-view {
+  background-image: url('../assets/Filter/three-products-icon.svg');
+}
+
+.two-product-view {
+  background-image: url('../assets/Filter/two-products-icon.svg');
+}
+
+/* Active state - green version */
+.four-product-view.active {
+  background-image:url('../assets/Filter/four-products-filled-icon.svg');
+}
+
+.three-product-view.active {
+   background-image:url('../assets/Filter/three-products-filled-icon.svg');
+
+}
+
+.two-product-view.active {
+    background-image:url('../assets/Filter/two-products-filled-icon.svg');
+
+}
+
+/* Optional: Add a subtle scale effect on hover */
+.four-product-view:hover,
+.three-product-view:hover,
+.two-product-view:hover {
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}

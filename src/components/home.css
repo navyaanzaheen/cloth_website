@@ -1,0 +1,219 @@
+/* Product Grid */
+.product-grid {
+  display: grid;
+  gap: 16px;
+  margin: 2rem;
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-4 {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* Product Card */
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  background-color: #fff;
+  transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.product-name {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.product-price {
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.discounted-price {
+  color: #222121;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #17161657;
+
+}
+
+.product-discount {
+  color: white;
+  background-color: lightgreen;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-right: 8px;
+  margin-top: 10px;
+}
+
+/* Add to Cart Button */
+.add-to-cart {
+  padding: 8px 16px;
+  background-color: transparent;
+  border-color: #c7c7c7;
+  color: #949494;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.add-to-cart:hover {
+  background-color:lightgreen;
+  color: white;
+}
+
+/* Top Controls */
+.top-controls-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  flex-wrap: nowrap;
+}
+
+/* Inline Meta Row */
+.product-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Badge Styles */
+.badge {
+  font-size: 0.85rem;
+  padding: 6px 10px;
+  border-radius: 4px;
+  color: white;
+  white-space: nowrap;
+}
+
+/* Specific Badge Colors */
+.badge.new {
+  background-color: #0ae73e;
+  padding: 10px 10px;;
+  font-size: 1rem;
+}
+
+.badge.low-stock {
+  background-color: grey;
+  padding: 11px 10px;
+  font-size: 0.85rem;
+}
+
+
+.product-discount {
+  background-color: lightgreen;
+  color: white;
+  font-size: 0.85rem;
+  padding: 8px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  margin-top:16px;
+}
+
+
+
+/* Grid Layout Styles */
+.product-grid {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-4,
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-4,
+  .grid-3,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Product card styles */
+.product-card {
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.gallery-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
